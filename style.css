@@ -66,18 +66,17 @@ footer{
     body {
         background: url("./images/bg-mobile.svg") no-repeat, blueviolet;
         background-size: cover;
-        text-align: center;
         font-size: 14px;
         margin: 0;
         padding: 0;
     }
     .img1{
         width: 160px;
-        margin-left: 30px;
+        margin-left: 10px;
     }
     .img2{
-        width: 390px;
-        margin-left: 30px;
+        width: 360px;
+        margin-left: 10px;
     }
     .main{
         display: block;
@@ -89,5 +88,13 @@ footer{
     .img3{
         width: 24px;
         height: 24px;
+    }
+    p{
+        font-size: 12px
+    }
+    footer{
+        display: flex;
+        margin-top: 10px;
+        padding-left: 50%;
     }
 }
